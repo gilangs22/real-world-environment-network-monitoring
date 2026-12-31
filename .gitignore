@@ -1,0 +1,37 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+
+dist/
+build/
+frontend/dist.bak.*
+
+graphify-out/
+
+backend/ADMIN_CREDENTIALS.txt
+
+# ===== Konfigurasi & data lokal (jangan di-commit) =====
+backend/config/devices.json
+backend/config/network-map.json
+backend/config/runtime-settings.json
+backend/data/ip-sync-log.json
+backend/data/*.log
+
+# ===== Backup / arsip lokal =====
+_backup_*/
+**/_backup_*/
+*.bak
+*.bak.*
+
+# ===== Log =====
+*.log
+
+.DS_Store
+Thumbs.db
+
+# backup files (any level)
+_backup_*
+**/_backup_*

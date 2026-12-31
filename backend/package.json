@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "UWKS Network Monitoring Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "sync-devices": "node scripts/syncDevices.js",
+    "set-admin-password": "node scripts/setAdminPassword.js"
+  },
+  "keywords": [
+    "zabbix",
+    "monitoring",
+    "network",
+    "express",
+    "api"
+  ],
+  "author": "Gilang Saputra",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-routeros": "^1.6.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

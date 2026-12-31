@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "note": "Contoh peta infrastruktur. Salin ke network-map.json lalu sesuaikan dengan kampus Anda. Data di sini fiktif.",
+  "modes": [
+    {
+      "id": "infra",
+      "label": "Infrastruktur",
+      "short": "Infra",
+      "order": 1,
+      "categories": ["router", "switch", "ap", "server"]
+    },
+    {
+      "id": "cctv",
+      "label": "CCTV",
+      "short": "CCTV",
+      "order": 2,
+      "categories": ["cctv"]
+    },
+    {
+      "id": "client",
+      "label": "Client / Endpoint",
+      "short": "Client",
+      "order": 3,
+      "categories": ["client"]
+    },
+    {
+      "id": "all",
+      "label": "Semua Perangkat",
+      "short": "Semua",
+      "order": 9,
+      "categories": []
+    }
+  ],
+  "buildings": [
+    { "id": "ft", "label": "Fakultas Teknik", "short": "FT", "order": 1, "group": "faculty" },
+    { "id": "feb", "label": "Fakultas Ekonomi & Bisnis", "short": "FEB", "order": 2, "group": "faculty" },
+    { "id": "fk", "label": "Fakultas Kedokteran", "short": "FK", "order": 3, "group": "faculty" },
+    { "id": "gedung-a", "label": "Gedung A", "short": "Ged. A", "order": 10, "group": "building" },
+    { "id": "infra", "label": "Infrastruktur Jaringan", "short": "Infra", "order": 90, "group": "system" },
+    { "id": "cctv", "label": "CCTV", "short": "CCTV", "order": 91, "group": "system" },
+    { "id": "lainnya", "label": "Belum Terklasifikasi", "short": "Lainnya", "order": 999, "group": "other" }
+  ],
+  "interfaces": {
+    "vlan10-ft": { "building": "ft", "floor": "Lantai 1", "kind": "client" },
+    "vlan11-ft": { "building": "ft", "floor": "Lantai 2", "kind": "client" },
+    "vlan20-feb": { "building": "feb", "floor": "Lantai 1", "kind": "client" },
+    "vlan30-fk": { "building": "fk", "floor": "Lantai 3", "kind": "client" },
+    "vlan40-cctv": { "building": "cctv", "kind": "cctv" },
+    "vlan50-infra": { "building": "infra", "kind": "infra" }
+  },
+  "keywordRules": [
+    { "match": "cctv", "kind": "cctv", "building": "cctv" },
+    { "match": "camera", "kind": "cctv", "building": "cctv" },
+    { "match": "access point", "kind": "infra", "building": "infra" }
+  ],
+  "subnetRules": [
+    { "cidr": "192.0.2.0/24", "building": "ft", "kind": "client" },
+    { "cidr": "198.51.100.0/24", "building": "feb", "kind": "client" }
+  ],
+  "locationRules": [
+    { "match": "TEKNIK", "building": "ft" },
+    { "match": "FEB", "building": "feb" },
+    { "match": "KEDOKTERAN", "building": "fk" },
+    { "match": "GEDUNG A", "building": "gedung-a" }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "host": "ROUTER-DEMO-01",
+    "name": "Core Router (Demo)",
+    "ip": "192.0.2.1",
+    "port": "161",
+    "floor": 2,
+    "location": "Ruang Server",
+    "type": "Router",
+    "method": "SNMP",
+    "template": "Mikrotik by SNMP",
+    "group": "Infrastruktur"
+  },
+  {
+    "host": "AP-DEMO-001",
+    "name": "Access Point (Demo)",
+    "ip": "192.0.2.11",
+    "port": "10050",
+    "floor": 1,
+    "location": "Gedung A - Lantai 1",
+    "type": "Access Point",
+    "method": "ICMP Ping",
+    "template": "ICMP Ping",
+    "group": "Fakultas Teknik"
+  },
+  {
+    "host": "AP-DEMO-002",
+    "name": "Access Point (Demo)",
+    "ip": "192.0.2.12",
+    "port": "10050",
+    "floor": 2,
+    "location": "Gedung A - Lantai 2",
+    "type": "Access Point",
+    "method": "ICMP Ping",
+    "template": "ICMP Ping",
+    "group": "Fakultas Teknik"
+  },
+  {
+    "host": "SW-DEMO-001",
+    "name": "Switch Managed (Demo)",
+    "ip": "192.0.2.21",
+    "port": "161",
+    "floor": 1,
+    "location": "Gedung A - Distribusi",
+    "type": "Switch Managed",
+    "method": "SNMP",
+    "template": "Network Generic Device by SNMP",
+    "group": "Fakultas Teknik"
+  }
+]
